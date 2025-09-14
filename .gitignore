@@ -1,1 +1,6 @@
+# Python cache files
 __pycache__/
+*.py[cod]
+
+# Auto-generated review file
+code_review.md
